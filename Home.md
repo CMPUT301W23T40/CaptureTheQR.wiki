@@ -4,9 +4,9 @@ Our goal is to create a mobile application that allows us to hunt for the cooles
 
 We want users to compete with each other for the highest scoring QR codes, the most QR codes, the highest sum of QR codes, or highest scoring QR codes in a region. 
 
-When a player scans a QR code they will take a photo of what or where the QR code is and also record the geolocation of the QR code. 
+When a player scans a QR code they will have the option to take a photo of what or where the QR code is and also record the geolocation of the QR code. 
 
-Players can see on a map local QR codes that other players have scanned.
+On a map, players can see local QR codes that other players have scanned.
 
 # Members
 | Name| Github Username|

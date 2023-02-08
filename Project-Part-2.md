@@ -12,25 +12,31 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 ### Part of the player
 | Responsibilities | Collaborators|
 | --- | --- |
-| The player can view QR |QR Code |
-| The player can add QR |QR Code |
-| The player can remove QR | QR Code |
-| The player can edit QR | QR Code|
-| The player can search for QR codes | QR Code |
-| The player can search for other players |Players |
-| The player can comment on QR codes | Scoreboard |
+| Can view QR |QR Code |
+| Can add QR |QR Code |
+| Can remove QR | QR Code |
+| Can edit QR | QR Code|
+| Can search for QR codes | QR Code |
+| Can search for other players |PlayersList |
+| Can comment on QR codes | Player, Scoreboard |
 | Scan the QR code| QR Analyzer, Camera|
-| Share and record geolocation| Location tracker|
+| Can record geolocation| Locationtracker|
+| Can take photo of QR code object or location| Photo, Camera |
 
 
 ## User Account
 ### 
 | Responsibilities | Collaborators|
 | --- | --- |
-| Record the username/ contact information | --- |
-| Record the device of the user | --- |
+| Record the username/ contact information |Player|
+| Record the device of the user | Player |
 
-
+## Location Tracker
+### 
+| Responsibilities | Collaborators|
+| --- | --- |
+| Record the location of QR code |Player, Camera|
+| Record real time location of the player | Player |
 ## Camera
 ### 
 | Responsibilities | Collaborators|
@@ -45,15 +51,15 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 ### 
 | Responsibilities | Collaborators|
 | --- | --- |
-| Ask the player if they want to save the picture| C2|
-| Send the picture to the Photo Lib if the user allows| C2|
+| Ask the player if they want to save the picture| |
+| Send the picture to the Photo Lib if the user allows| |
 
 ## SaveGeoLocationFragment
 ### 
 | Responsibilities | Collaborators|
 | --- | --- |
-| Ask the player if they want to save the location| C2|
-| Save the location if the user allows| C2|
+| Ask the player if they want to save the location| LocationTracker|
+| Save the location if the user allows| LocationTracker|
 
 
 ## QR Analyzer 

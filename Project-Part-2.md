@@ -131,7 +131,7 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 | --- | --- |
 | Store the pictures taken by the player | Photo, Player |
 
-## PictureLibrary
+## Photo
 ### 
 | Responsibilities | Collaborators|
 | --- | --- |

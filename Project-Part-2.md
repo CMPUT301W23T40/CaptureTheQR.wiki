@@ -6,25 +6,24 @@ All product backlog can be found [here](https://github.com/orgs/CMPUT301W23T40/p
 need to fill this out  (❁´◡`❁)
 
 # Object-Oriented Analysis
-To complete our OO Analysis, we have implimented CRC cards to easily identify the responsibilities and collaborators of each class
+To complete our OO Analysis, we have implemented CRC cards to easily identify the responsibilities and collaborators of each class
 
 ## Player
 ### Part of the player
 | Responsibilities | Collaborators|
 | --- | --- |
-| The player can add and view QR | c1|
-| The player can remove QR | --- |
-| The player can edit QR | --- |
-| The player can search for QR codes | --- |
-| The player can search for other players | --- |
-| The player can comment on QR codes | --- |
-| Scan the QR code| QR Analyzer|
+| The player can view QR |QR Code |
+| The player can add QR |QR Code |
+| The player can remove QR | QR Code |
+| The player can edit QR | QR Code|
+| The player can search for QR codes | QR Code |
+| The player can search for other players |Players |
+| The player can comment on QR codes | Scoreboard |
+| Scan the QR code| QR Analyzer, Camera|
 | Share and record geolocation| Location tracker|
-| Compete for points | Scoreboard|
-| Take pictures | Camera|
-| Gain points | Pictures Lib|
 
-## UserAccount
+
+## User Account
 ### 
 | Responsibilities | Collaborators|
 | --- | --- |
@@ -37,10 +36,10 @@ To complete our OO Analysis, we have implimented CRC cards to easily identify th
 | Responsibilities | Collaborators|
 | --- | --- |
 | Scan the QR | Player|
-| Communicate the information back | QR Analyzer |
-| Take pictures | Pictures Lib|
-| Show the SavePicFragment| C2|
-| Show the SaveGeoLocationFragment| C2|
+| Communicate the information back | QR Analyzer, QR Code |
+| Take pictures | PicturesLibrary|
+| Show the SavePicFragment| SavePicFragment|
+| Show the SaveGeoLocationFragment| SaveGeoLocationFragment|
 
 ## SavePicFragment
 ### 

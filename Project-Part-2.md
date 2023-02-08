@@ -20,23 +20,23 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 | Can search for other players |PlayersList |
 | Can comment on QR codes | Player, Scoreboard |
 | Scan the QR code| QR Analyzer, Camera|
-| Can record geolocation| Locationtracker|
-| Can take photo of QR code object or location| Photo, Camera |
+| Can record geolocation| Location|
+| Can take photo of QR code object or location| Photo , Camera |
 
 
 ## User Account
 ### 
 | Responsibilities | Collaborators|
 | --- | --- |
-| Record the username/ contact information |Player|
-| Record the device of the user | Player |
+| Has a username/ contact information |Player|
+| Has a device of the user | Player |
 
-## Location Tracker
+## Players List
 ### 
 | Responsibilities | Collaborators|
 | --- | --- |
-| Record the location of QR code |Player, Camera|
-| Record real time location of the player | Player |
+| Has a list of players |Player|
+
 ## Camera
 ### 
 | Responsibilities | Collaborators|
@@ -51,75 +51,91 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 ### 
 | Responsibilities | Collaborators|
 | --- | --- |
-| Ask the player if they want to save the picture| |
-| Send the picture to the Photo Lib if the user allows| |
+| Ask the player if the player wants to save the picture| Player|
+| Send the picture to the PhotoLibrary if the user allows| PicturesLibrary|
+
+## PicturesLibrary
+### 
+| Responsibilities | Collaborators|
+| --- | --- |
+| Has the picture of the QR code| Camera, Player|
+
 
 ## SaveGeoLocationFragment
 ### 
 | Responsibilities | Collaborators|
 | --- | --- |
-| Ask the player if they want to save the location| LocationTracker|
-| Save the location if the user allows| LocationTracker|
+| Ask the player if they want to save the location| Location|
+| Save the location if the user allows| Location|
 
 
 ## QR Analyzer 
 ### 
 | Responsibilities | Collaborators|
 | --- | --- |
-| Get information from the camera | Player|
-| Score the QR | Camera |
-| This class will assign a human readable name to the QR code scanned| |
-| This class will create a visualization for a QR | |
+| Get information from the camera | Player, Camera|
+| Score the QR | QR code |
+| This class will assign a human readable name to the QR code scanned| QR code |
+| This class will create a visualization for the QR | QR code |
 
 ## Location
 ### 
 | Responsibilities | Collaborators|
 | --- | --- |
-| Get the location of the QR by communicating with API | QR Analyzer|
-| Save the geolocation | Camera |
-|  | |
+| Get the location of the QR by communicating with API | Camera|
+| Save the geolocation | |
+| Track the real time geolocation | |
+
+
 
 
 ## QR Code
 ### 
 | Responsibilities | Collaborators|
 | --- | --- |
-| Save the name of the QR | |
-| Save the geolocation |  |
-| Save the visualization | |
-| Save the player name(s) | |
-| Save the QR score | |
-|Save the comments associated with the QR | --- |
+| Save the name of the QR |QR Analyzer |
+| Save the geolocation | Player, Location |
+| Save the visualization |QR Analyzer |
+| Save the player name(s) |PlayerList |
+| Save the QR score | Scoreboard |
+|Save the comments associated with the QR |Player |
 
 ## SearchUser
 ### 
 | Responsibilities | Collaborators|
 | --- | --- |
-| Search by the player name(s) | |
+| Search by the player name(s) | PlayerList |
 
 
 ## SearchQR
 ### 
 | Responsibilities | Collaborators|
 | --- | --- |
-| Search by the geolocation |  |
-| Show the geolocation of nearby geolocation|  |
+| Search by the geolocation | Location |
+| Show the geolocation of nearby geolocation| Location |
 
 
 ## Scoreboard
 ### 
 | Responsibilities | Collaborators|
 | --- | --- |
-| Show the scores of all users |  |
-| Display the highest score|  |
-| Calculate approximate ranking of the user|  |
-| Show the approximate ranking of the user|  |
+| Show the scores of all users | PlayerList |
+| Display the highest score| QR Code  |
+| Has list of scanned QR codes| QR Code  |
+| Calculate approximate ranking of the user| Player  |
+| Show the approximate ranking of the user| Player |
 
 ## PictureLibrary
 ### 
 | Responsibilities | Collaborators|
 | --- | --- |
-| Store the pictures taken by the  |  |
+| Store the pictures taken by the player | Photo, Player |
+
+## PictureLibrary
+### 
+| Responsibilities | Collaborators|
+| --- | --- |
+| Photo taken by the player | Player |
 
 
 

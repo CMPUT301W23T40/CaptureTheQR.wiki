@@ -83,8 +83,8 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 | Responsibilities | Collaborators|
 | --- | --- |
 | Get the location of the QR by communicating with API | Camera|
-| Save the geolocation | |
-| Track the real time geolocation | |
+| Save/maintain information about the geolocation | |
+| Track the real time geolocation | Player |
 
 
 

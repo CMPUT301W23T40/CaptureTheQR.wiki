@@ -9,7 +9,7 @@ need to fill this out  (❁´◡`❁)
 To complete our OO Analysis, we have implemented CRC cards to easily identify the responsibilities and collaborators of each class
 
 ## Player
-### Part of the player
+###
 | Responsibilities | Collaborators|
 | --- | --- |
 | Can view QR |QR Code |

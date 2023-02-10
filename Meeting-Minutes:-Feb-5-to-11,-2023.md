@@ -12,7 +12,7 @@
 - Search other players by username
 - View their profile + general stats
 
-## QR Code:
+### QR Code:
 - Scan code
 - Get score of code
 - Says if new or other player(s) scanned it before

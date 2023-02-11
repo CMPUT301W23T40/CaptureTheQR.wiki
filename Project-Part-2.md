@@ -13,28 +13,17 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 | Responsibilities | Collaborators|
 | --- | --- |
 | Can view QR |QR Code |
-| Can add QR |QR Code |
 | Can remove QR | QR Code |
 | Can search for QR codes | QR Code |
 | Can search for other players |---|
 | Can comment on QR codes | Player, Scoreboard |
-| Scan the QR code| QR Analyzer, Camera|
+| Scan the QR code| QR Analyzer|
 | Can record geolocation| Map|
-| Can take photo of QR code object or location| Photo , Camera |
+| Can take photo of QR code object or location| Photo |
 | Has a username/ contact information |---|
 | Has a device of the user |---|
 
 
-
-## Camera
-### 
-| Responsibilities | Collaborators|
-| --- | --- |
-| Scan the QR | Player|
-| Communicate the information back | QR Analyzer, QR Code |
-| Take pictures | QR Code|
-| Show the SavePicFragment| SavePicFragment|
-| Show the SaveGeoLocationFragment| SaveGeoLocationFragment|
 
 ## SavePicFragment
 ### 
@@ -56,7 +45,7 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 ### 
 | Responsibilities | Collaborators|
 | --- | --- |
-| Get information from the camera | Player, Camera|
+| Get information from the picture | Player|
 | Score the QR | QR code |
 | This class will assign a human readable name to the QR code scanned| QR code |
 | This class will create a visualization for the QR | QR code |

@@ -15,27 +15,16 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 | Can view QR |QR Code |
 | Can add QR |QR Code |
 | Can remove QR | QR Code |
-| Can edit QR | QR Code|
 | Can search for QR codes | QR Code |
-| Can search for other players |PlayersList |
+| Can search for other players |---|
 | Can comment on QR codes | Player, Scoreboard |
 | Scan the QR code| QR Analyzer, Camera|
-| Can record geolocation| Location|
+| Can record geolocation| Map|
 | Can take photo of QR code object or location| Photo , Camera |
+| Has a username/ contact information |---|
+| Has a device of the user |---|
 
 
-## User Account
-### 
-| Responsibilities | Collaborators|
-| --- | --- |
-| Has a username/ contact information |Player|
-| Has a device of the user | Player |
-
-## Players List
-### 
-| Responsibilities | Collaborators|
-| --- | --- |
-| Has a list of players |Player|
 
 ## Camera
 ### 
@@ -43,7 +32,7 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 | --- | --- |
 | Scan the QR | Player|
 | Communicate the information back | QR Analyzer, QR Code |
-| Take pictures | PicturesLibrary|
+| Take pictures | QR Code|
 | Show the SavePicFragment| SavePicFragment|
 | Show the SaveGeoLocationFragment| SaveGeoLocationFragment|
 
@@ -52,21 +41,15 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 | Responsibilities | Collaborators|
 | --- | --- |
 | Ask the player if the player wants to save the picture| Player|
-| Send the picture to the PhotoLibrary if the user allows| PicturesLibrary|
-
-## PicturesLibrary
-### 
-| Responsibilities | Collaborators|
-| --- | --- |
-| Has the picture of the QR code| Camera, Player|
+| Attach the picture to the QR Code | QR Code|
 
 
 ## SaveGeoLocationFragment
 ### 
 | Responsibilities | Collaborators|
 | --- | --- |
-| Ask the player if they want to save the location| Location|
-| Save the location if the user allows| Location|
+| Ask the player if they want to save the location| Map|
+| Save the location if the user allows| Map|
 
 
 ## QR Analyzer 
@@ -78,13 +61,14 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 | This class will assign a human readable name to the QR code scanned| QR code |
 | This class will create a visualization for the QR | QR code |
 
-## Location
+## Map
 ### 
 | Responsibilities | Collaborators|
 | --- | --- |
-| Get the location of the QR by communicating with API | Camera|
-| Save/maintain information about the geolocation | |
-| Track the real time geolocation | Player |
+| Get the location of the player and QR code|Player|
+| Save/maintain information about the geolocation | ---|
+| Search QR by the geolocation | ---|
+| Show the geolocation of nearby QR|---|
 
 
 
@@ -94,9 +78,8 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 | Responsibilities | Collaborators|
 | --- | --- |
 | Save the name of the QR |QR Analyzer |
-| Save the geolocation | Player, Location |
+| Save the geolocation | Player, Map |
 | Save the visualization |QR Analyzer |
-| Save the player name(s) |PlayerList |
 | Save the QR score | Scoreboard |
 |Save the comments associated with the QR |Player |
 
@@ -104,32 +87,19 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 ### 
 | Responsibilities | Collaborators|
 | --- | --- |
-| Search by the player name(s) | PlayerList |
-
-
-## SearchQR
-### 
-| Responsibilities | Collaborators|
-| --- | --- |
-| Search by the geolocation | Location |
-| Show the geolocation of nearby geolocation| Location |
-
+| Search by the player name(s) | Player |
 
 ## Scoreboard
 ### 
 | Responsibilities | Collaborators|
 | --- | --- |
-| Show the scores of all users | PlayerList |
+| Show the scores of all users | --- |
 | Display the highest score| QR Code  |
 | Has list of scanned QR codes| QR Code  |
 | Calculate approximate ranking of the user| Player  |
 | Show the approximate ranking of the user| Player |
 
-## PictureLibrary
-### 
-| Responsibilities | Collaborators|
-| --- | --- |
-| Store the pictures taken by the player | Photo, Player |
+
 
 ## Photo
 ### 

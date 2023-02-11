@@ -15,7 +15,7 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 | Can view QR |QR Code |
 | Can remove QR | QR Code |
 | Can search for QR codes | QR Code |
-| Can search for other players |---|
+| Can search for other players |SearchUser|
 | Can comment on QR codes | Player, Scoreboard |
 | Scan the QR code| QR Analyzer|
 | Can record geolocation| Map|

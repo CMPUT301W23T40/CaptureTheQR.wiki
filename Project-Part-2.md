@@ -8,6 +8,7 @@ need to fill this out  (❁´◡`❁)
 # Object-Oriented Analysis
 To complete our OO Analysis, we have implemented CRC cards to easily identify the responsibilities and collaborators of each class
 
+
 ## Player
 ###
 | Responsibilities | Collaborators|
@@ -27,6 +28,7 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 | Has list of their own scanned QR Codes | QR Code |
 | Show estimate of their rank for the highest scoring unique QR code | Scoreboard |
 
+
 ## QR Analyzer 
 ### 
 | Responsibilities | Collaborators|
@@ -37,6 +39,7 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 | This class will create a visualization for the QR | QR code |
 | Calculate score of the QR code |---|
 | Create QR code object to store its info | QR Code |
+
 
 ## Map
 ### 
@@ -56,11 +59,20 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 | --- | --- |
 | Save the hash value representation of the QR Code | QR Analyzer |
 | Save the name of the QR |QR Analyzer |
-| Maintain and share the number of players that scanned this | Player |
-| Save the geolocation if given | Player, Map |
+| Has list of players that scanned this | Player |
+| Has list of geolocations | Player, Map |
 | Save the visualization | QR Analyzer |
 | Save the QR score | QR Analyzer, Scoreboard |
-| Save the comments associated with the QR Code |Player |
+| Has list of comments associated with the QR Code | Comment |
+
+
+## QR Code Library
+### 
+| Responsibilities | Collaborators|
+| --- | --- |
+| Has list of all QR codes | QR Code |
+| Display QR Code info including comments | QR Code |
+| Allow players to comment on QR Code's that they scanned | QR Code, Player, Comment |
 
 
 ## Scoreboard
@@ -74,6 +86,10 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 | Allow player to search for other players by username | Player |
 
 
-
+## Comment
+### 
+| Responsibilities | Collaborators|
+| --- | --- |
+| Maintains name of player and its content | Player, QR Code |
 
 

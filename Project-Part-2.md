@@ -12,53 +12,41 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 ###
 | Responsibilities | Collaborators|
 | --- | --- |
-| Can view QR |QR Code |
-| Can remove QR | QR Code |
-| Can search for QR codes | QR Code |
-| Can search for other players |SearchUser|
-| Can comment on QR codes | Player, Scoreboard |
-| Scan the QR code| QR Analyzer|
-| Can record geolocation| Map|
-| Can take photo of QR code object or location| Photo |
-| Has a username/ contact information |---|
-| Has a device of the user |---|
-
-
-
-## SavePicFragment
-### 
-| Responsibilities | Collaborators|
-| --- | --- |
-| Ask the player if the player wants to save the picture| Player|
-| Attach the picture to the QR Code | QR Code|
-
-
-## SaveGeoLocationFragment
-### 
-| Responsibilities | Collaborators|
-| --- | --- |
-| Ask the player if they want to save the location| Map|
-| Save the location if the user allows| Map|
-
+| Can view QR Codes (all or their own) |QR Code |
+| Can remove their QR Codes| QR Code |
+| Can search for nearby QR codes | QR Code, Map |
+| Can search for other players ||
+| Can view other players' profile ||
+| Can comment on QR codes | QR Code, Scoreboard |
+| Scan/add the QR code | QR Code, QR Analyzer|
+| Can record geolocation of QR code object/location | Location, QR Code |
+| Can take and share photo of QR code object/location | Photo, QR Code |
+| Has a unique username and contact information |---|
+| Records the user's unique device |---|
+| Calculate sum of scores from their QR Codes and other metrics | QR Code |
+| Has list of their own scanned QR Codes | QR Code |
+| Show estimate of their rank for the highest scoring unique QR code | Scoreboard |
 
 ## QR Analyzer 
 ### 
 | Responsibilities | Collaborators|
 | --- | --- |
-| Get information from the picture | Player|
-| Score the QR | QR code |
+| Get information from the scanned QR code | Player |
+| Convert QR code content to hash value | |
 | This class will assign a human readable name to the QR code scanned| QR code |
 | This class will create a visualization for the QR | QR code |
+| Calculate score of the QR code | |
+| Create QR code object to store its info | QR Code |
 
 ## Map
 ### 
 | Responsibilities | Collaborators|
 | --- | --- |
-| Get the location of the player and QR code|Player|
-| Save/maintain information about the geolocation | ---|
-| Search QR by the geolocation | ---|
-| Show the geolocation of nearby QR|---|
-
+| Get the geolocation of the player | Player |
+| Show the nearby QR Codes on map | QR Code |
+| Has list of all scanned QR Codes | QR Code |
+| Search for QR Codes by the geolocation | QR Code |
+| Display list of QR Codes near the searched geolocation | QR Code |
 
 
 
@@ -66,35 +54,25 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 ### 
 | Responsibilities | Collaborators|
 | --- | --- |
+| Save the hash value representation of the QR Code | QR Analyzer |
 | Save the name of the QR |QR Analyzer |
-| Save the geolocation | Player, Map |
-| Save the visualization |QR Analyzer |
-| Save the QR score | Scoreboard |
-|Save the comments associated with the QR |Player |
+| Maintain and share the number of players that scanned this | Player |
+| Save the geolocation if given | Player, Map |
+| Save the visualization | QR Analyzer |
+| Save the QR score | QR Analyzer, Scoreboard |
+| Save the comments associated with the QR Code |Player |
 
-## SearchUser
-### 
-| Responsibilities | Collaborators|
-| --- | --- |
-| Search by the player name(s) | Player |
 
 ## Scoreboard
 ### 
 | Responsibilities | Collaborators|
 | --- | --- |
-| Show the scores of all users | --- |
-| Display the highest score| QR Code  |
-| Has list of scanned QR codes| QR Code  |
-| Calculate approximate ranking of the user| Player  |
-| Show the approximate ranking of the user| Player |
+| Allow player to choose ranking metric (highest scoring QR codes, the most QR codes, the highest sum of QR codes, or highest scoring QR codes in a region) | --- |
+| Display list of players based on rank | Player |
+| Has list of all players | Player |
+| Show the approximate ranking of the user | Player |
+| Allow player to search for other players by username | Player |
 
-
-
-## Photo
-### 
-| Responsibilities | Collaborators|
-| --- | --- |
-| Photo taken by the player | Player |
 
 
 

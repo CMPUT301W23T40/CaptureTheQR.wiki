@@ -91,5 +91,6 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 | Responsibilities | Collaborators|
 | --- | --- |
 | Maintains name of player and its content | Player, QR Code |
+| React to the comments | Player, QR Code |
 
 

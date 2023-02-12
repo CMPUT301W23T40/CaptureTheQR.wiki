@@ -15,8 +15,8 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 | Can view QR Codes (all or their own) |QR Code |
 | Can remove their QR Codes| QR Code |
 | Can search for nearby QR codes | QR Code, Map |
-| Can search for other players ||
-| Can view other players' profile ||
+| Can search for other players |---|
+| Can view other players' profile |---|
 | Can comment on QR codes | QR Code, Scoreboard |
 | Scan/add the QR code | QR Code, QR Analyzer|
 | Can record geolocation of QR code object/location | Location, QR Code |
@@ -32,10 +32,10 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 | Responsibilities | Collaborators|
 | --- | --- |
 | Get information from the scanned QR code | Player |
-| Convert QR code content to hash value | |
+| Convert QR code content to hash value |---|
 | This class will assign a human readable name to the QR code scanned| QR code |
 | This class will create a visualization for the QR | QR code |
-| Calculate score of the QR code | |
+| Calculate score of the QR code |---|
 | Create QR code object to store its info | QR Code |
 
 ## Map

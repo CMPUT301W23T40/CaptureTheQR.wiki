@@ -119,7 +119,9 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 
 
 # Full Storyboard
+*********************************************************************
 **Right click on the lossless image to zoom in to get a better view**
+*********************************************************************
 ![301 Storyboard (1)](https://user-images.githubusercontent.com/90580132/218366426-4029fad4-8a11-485b-933a-4113c2258394.png)
 
 

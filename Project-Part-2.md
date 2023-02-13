@@ -3,7 +3,16 @@ All product backlog can be found [here](https://github.com/orgs/CMPUT301W23T40/p
 
 
 # User Interface Mockups and Storyboard Sequences
-need to fill this out  (❁´◡`❁)
+<img width="726" alt="Screen Shot 2023-02-12 at 6 31 49 PM" src="https://user-images.githubusercontent.com/70451233/218351264-165c83af-624a-4fa8-8aa0-86f9d57818c8.png">
+
+
+
+<img width="983" alt="Screen Shot 2023-02-12 at 6 38 01 PM" src="https://user-images.githubusercontent.com/70451233/218351830-80b68e4d-ea0f-4c46-8894-a60d03bee91a.png">
+
+
+<img width="599" alt="Screen Shot 2023-02-12 at 6 39 10 PM" src="https://user-images.githubusercontent.com/70451233/218351932-b9cfdc7d-0317-484e-8bfd-e901a02be025.png">
+
+
 
 # Object-Oriented Analysis
 To complete our OO Analysis, we have implemented CRC cards to easily identify the responsibilities and collaborators of each class

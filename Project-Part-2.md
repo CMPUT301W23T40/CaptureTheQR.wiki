@@ -82,7 +82,7 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 | Save the name of the QR |QR Analyzer |
 | Save the visualization | QR Analyzer |
 | Save the QR score | QR Analyzer, Scoreboard |
-| Has list of scanners | ScannerInfo |
+| Has list of scanners' info | ScannerInfo |
 
 
 ## ScannerInfo

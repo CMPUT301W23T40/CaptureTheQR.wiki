@@ -3,14 +3,22 @@ All product backlog can be found [here](https://github.com/orgs/CMPUT301W23T40/p
 
 
 # User Interface Mockups and Storyboard Sequences
-<img width="726" alt="Screen Shot 2023-02-12 at 6 31 49 PM" src="https://user-images.githubusercontent.com/70451233/218351264-165c83af-624a-4fa8-8aa0-86f9d57818c8.png">
+## Storyboard: Login and Navigation
+![storyboard_login](https://user-images.githubusercontent.com/100548563/218363107-be2cff97-87d3-42c6-a376-2718c6dc2474.png)
+
+## Storyboard: QR Map
+![storyboard_map](https://user-images.githubusercontent.com/100548563/218363211-86b76d7e-9390-4342-b5b5-d9852a934615.png)
+
+## Storyboard: Add/Scan QR Code
+![storyboard_add](https://user-images.githubusercontent.com/100548563/218363349-f326f85d-2165-4a80-93a7-1b386628e886.png)
+
+## Storyboard: Scoreboard
+![storyboard_score1](https://user-images.githubusercontent.com/100548563/218363511-83eab3a5-7515-4fed-831b-ee9947a116bb.png)
+![storyboard_score2](https://user-images.githubusercontent.com/100548563/218363612-ed8fab22-8395-487e-a97d-27c98341616c.png)
 
 
-
-<img width="983" alt="Screen Shot 2023-02-12 at 6 38 01 PM" src="https://user-images.githubusercontent.com/70451233/218351830-80b68e4d-ea0f-4c46-8894-a60d03bee91a.png">
-
-
-<img width="599" alt="Screen Shot 2023-02-12 at 6 39 10 PM" src="https://user-images.githubusercontent.com/70451233/218351932-b9cfdc7d-0317-484e-8bfd-e901a02be025.png">
+## Storyboard: Code Library 
+![stroyboard_library](https://user-images.githubusercontent.com/100548563/218363724-232f24be-f43b-49f4-898a-2839f2e38eb1.png)
 
 
 

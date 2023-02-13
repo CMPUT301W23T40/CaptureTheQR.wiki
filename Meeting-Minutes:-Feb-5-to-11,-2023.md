@@ -47,12 +47,3 @@
 ## Questions for Customer
 - None
 
-<br>
-
-# February 11
-
-## Questions for Customer
-- 
-
-## Action Items For Next Meeting
-- 

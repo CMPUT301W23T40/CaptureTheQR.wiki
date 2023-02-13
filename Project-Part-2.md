@@ -37,8 +37,8 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 | Has list of their own scanned QR Codes | QR Code |
 | Show estimate of their rank for the highest scoring unique QR code | Scoreboard |
 
-##PlayerInfo
-##
+## PlayerInfo
+###
 | Responsibilities | Collaborators|
 | --- | --- |
 |Records the player| Player|

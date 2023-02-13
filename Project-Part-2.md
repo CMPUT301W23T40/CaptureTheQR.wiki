@@ -54,7 +54,7 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 ### 
 | Responsibilities | Collaborators|
 | --- | --- |
-| Get information from the scanned QR code | |
+| Get information from the scanned QR code |---|
 | Convert QR code content to hash value |QR Code|
 | This class will assign a human readable name to the QR code scanned| QR code |
 | This class will create a visualization for the QR | QR code |

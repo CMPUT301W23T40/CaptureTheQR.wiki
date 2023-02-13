@@ -118,3 +118,7 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 | React to the comments | Player, QR Code |
 
 
+# Full Storyboard
+![301_Storyboard](https://user-images.githubusercontent.com/100548563/218364919-497c2709-d9a6-4363-b6d6-05a21be4f2c0.png)
+
+

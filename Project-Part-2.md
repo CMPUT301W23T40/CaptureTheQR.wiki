@@ -3,6 +3,11 @@ All product backlog can be found [here](https://github.com/orgs/CMPUT301W23T40/p
 
 
 # User Interface Mockups and Storyboard Sequences
+## Full Storyboard
+*********************************************************************
+**Right click on the lossless image and download it to get a better view**
+*********************************************************************
+![301 Storyboard (1)](https://user-images.githubusercontent.com/90580132/218366426-4029fad4-8a11-485b-933a-4113c2258394.png)
 ## Storyboard: Login and Navigation
 ![storyboard_login](https://user-images.githubusercontent.com/100548563/218363107-be2cff97-87d3-42c6-a376-2718c6dc2474.png)
 
@@ -118,10 +123,6 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 | React to the comments | Player, QR Code |
 
 
-# Full Storyboard
-*********************************************************************
-**Right click on the lossless image and download it to get a better view**
-*********************************************************************
-![301 Storyboard (1)](https://user-images.githubusercontent.com/90580132/218366426-4029fad4-8a11-485b-933a-4113c2258394.png)
+
 
 

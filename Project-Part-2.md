@@ -40,7 +40,7 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 | Can search for nearby QR codes | QR Code, Map |
 | Can search for other players |Scoreboard|
 | Can view other players' profile |Scoreboard|
-| Can comment on QR codes | QR Code, Scoreboard |
+| Can comment on QR codes | QR Code, QR code Library |
 | Scan/add the QR code | QR Code, QR Analyzer|
 | Can record geolocation of QR code object/location | Map, QR Code |
 | Can take and share photo of QR code object/location | Photo, QR Code |
@@ -49,14 +49,6 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 | Calculate sum of scores from their QR Codes and other metrics | QR Code |
 | Has list of their own scanned QR Codes | QR Code |
 | Show estimate of their rank for the highest scoring unique QR code | Scoreboard |
-
-## PlayerInfo
-###
-| Responsibilities | Collaborators|
-| --- | --- |
-|Records the player| Player|
-|Records the geolocation where this particular player scanned the code| Map|
-|Records the Player's comments|Player,Comment|
 
 ## QR Analyzer 
 ### 
@@ -88,21 +80,26 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 | --- | --- |
 | Save the hash value representation of the QR Code | QR Analyzer |
 | Save the name of the QR |QR Analyzer |
-| Has list of players that scanned this | Player, PlayerInfo |
-| Has list of geolocations | Player, Map, PlayerInfo |
 | Save the visualization | QR Analyzer |
 | Save the QR score | QR Analyzer, Scoreboard |
-| Has list of comments associated with the QR Code | Comment |
+| Has list of scanners | ScannerInfo |
 
+
+## ScannerInfo
+###
+| Responsibilities | Collaborators|
+| --- | --- |
+|Records the scanner's name|Player|
+|Records the geolocation where this particular scanner scanned the code| Map|
+|Records the scanner's comments|Comment|
 
 ## QR Code Library
 ### 
 | Responsibilities | Collaborators|
 | --- | --- |
-| Allow player to choose to browse all scanned QR codes or all their own | QR Code |
+| Allow player to view a list of all scanned or their own QR Codes | QR Code |
 | Display list of desired QR Codes | QR Code |
 | Can view detailed QR Code info | QR Code, Player, Comment|
-
 
 ## Scoreboard
 ### 
@@ -119,8 +116,8 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 ### 
 | Responsibilities | Collaborators|
 | --- | --- |
-| Maintains name of player and its content | Player, QR Code |
-| React to the comments | Player, QR Code |
+| Maintains comment content | --- |
+| Maintains when this comment was made | --- |
 
 
 

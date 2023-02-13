@@ -119,6 +119,6 @@ To complete our OO Analysis, we have implemented CRC cards to easily identify th
 
 
 # Full Storyboard
-![301_Storyboard](https://user-images.githubusercontent.com/100548563/218364919-497c2709-d9a6-4363-b6d6-05a21be4f2c0.png)
+![301 Storyboard (1)](https://user-images.githubusercontent.com/90580132/218366426-4029fad4-8a11-485b-933a-4113c2258394.png)
 
 

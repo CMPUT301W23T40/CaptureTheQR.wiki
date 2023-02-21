@@ -21,6 +21,8 @@ _Note: All names should be lower case_
 * qrPlayersScanned - Array
 1. stores username so it can map back to the players
 * qrComments - array of strings. The array of input is separated by commas. Any commas in the user message are escaped when they are taken in. This allows us to distinguish between user input and the delimitator. 
+* qrImages - Map- (Key: permalink - String, Value: username - String)
+
 
 
 

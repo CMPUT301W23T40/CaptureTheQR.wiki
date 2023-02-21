@@ -3,6 +3,7 @@
 ## Meeting Minutes for Database Brainstorming
 _Note: All names should be lower case_
 
+[Link to Database](https://console.firebase.google.com/u/1/project/capturetheqr/overview)
 
 ### player
 * Document ID - is the username 

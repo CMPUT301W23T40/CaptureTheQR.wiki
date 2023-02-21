@@ -6,4 +6,5 @@ _Note: All names should be lower case_
 * Document ID - is the username 
 * lastname - String
 * firstname - String
-* phoneNumber - Number
+* phoneNumber - String
+* highScore - number

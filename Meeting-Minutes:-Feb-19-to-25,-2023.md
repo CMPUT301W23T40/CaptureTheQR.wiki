@@ -7,8 +7,6 @@ _Note: All names should be lower case_
 
 ### player
 * Document ID - is the username 
-* lastname - String
-* firstname - String
 * phoneNumber - String
 * highScore - Number
 
@@ -17,7 +15,6 @@ _Note: All names should be lower case_
 * qrName - String 
 * qrScore - Number
 * qrVisual - String
-* qrComments - Map 
 * qrlocation - Geopoint
 * qrPlayersScanned - Array
 1. stores username so it can map back to the players

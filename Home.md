@@ -44,7 +44,7 @@ In your PR (Pull Request):
 # Java Naming Convention
 All variables will be named using camel case
 
-# Versioning of tools
+# Versioning of Tools
 | Tool| Version|
 | ----------- | ----------- |
 | Android Studio | Electric Eel 2022.1.1 |

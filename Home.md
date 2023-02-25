@@ -44,6 +44,13 @@ In your PR (Pull Request):
 # Java Naming Convention
 All variables will be named using camel case
 
+# Versioning of tools
+| Tool| Version|
+| ----------- | ----------- |
+| Android Studio | Electric Eel 2022.1.1 |
+| Phone Emulator Model | Pixel 3a|
+| Phone Emulator API | 30 |
+| Gradle Compile SDK | 33 |
 
 
 

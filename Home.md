@@ -42,7 +42,7 @@ In your PR (Pull Request):
   
   
 # Java Naming Convention
-All variables will be named using camel case
+All variables will be named using camel case ie. thisIsMyVariable
 
 # Versioning of Tools
 | Tool| Version|

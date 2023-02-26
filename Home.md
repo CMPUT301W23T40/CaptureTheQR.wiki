@@ -50,8 +50,9 @@ All variables will be named using camel case ie. `thisIsMyVariable`
 | Android Studio | Electric Eel 2022.1.1 |
 | Phone Emulator Model | Pixel 3a|
 | Phone Emulator API | 33 |
-| minSDK | 31 |
 | Gradle Compile SDK | 33 |
+| target SDK | 33 |
+| minSDK | 31 |
 | Gradle plugin version|7.3.1|
 | Gradle Version|7.4|
 

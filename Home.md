@@ -51,6 +51,8 @@ All variables will be named using camel case ie. `thisIsMyVariable`
 | Phone Emulator Model | Pixel 3a|
 | Phone Emulator API | 30 |
 | Gradle Compile SDK | 33 |
+| Gradle plugin version|7.3.1|
+| Gradle Version|7.4|
 
 
 

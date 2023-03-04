@@ -34,6 +34,7 @@ DB: - Anushka and Eric
 Delete ScannedCode from Player 
 Add geolocation to QRCode
 Work on QR code to the DB
+Removed the QRplayerScanned - duplicate data from ScannerInfo
 
 Front End: 
 Push PR Kevin

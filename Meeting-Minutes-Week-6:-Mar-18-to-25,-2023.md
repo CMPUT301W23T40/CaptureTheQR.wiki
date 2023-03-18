@@ -14,3 +14,4 @@
 * Work on smaller pieces so more people can work in parallel and not be stuck waiting on 1 person writing a lot of queries on their own
 * Tests - write tests for the parts you worked on!! Need to prioritize testing more
 * Nic (or Eric) - look into figuring out adding CI
+* Make sure to cite properly (include the license)

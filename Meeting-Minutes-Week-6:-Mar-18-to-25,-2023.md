@@ -15,3 +15,15 @@
 * Tests - write tests for the parts you worked on!! Need to prioritize testing more
 * Nic (or Eric) - look into figuring out adding CI
 * Make sure to cite properly (include the license)
+
+
+# Discussion
+## Scoreboard
+- change to show estimates in that page instead of in main (easier)- Anushka
+
+## Testing
+- need more cases especially for Scoreboard with multiple usernames having a variety of Codes - Zhiwen
+
+## What makes a QR Code close / in the same region as another one?
+- Region = city
+- difference of 0.5 degrees in Lat and Long

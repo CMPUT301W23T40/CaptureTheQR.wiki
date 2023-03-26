@@ -9,3 +9,5 @@
 - [US 09.01.01#25](https://github.com/CMPUT301W23T40/CaptureTheQR/issues/25): done but not sure if works (Eric) - waiting for Kevin's work
 - [US 05.01.01#18](https://github.com/CMPUT301W23T40/CaptureTheQR/issues/18): Eric working on this
 - [Bug in scoring system#86](https://github.com/CMPUT301W23T40/CaptureTheQR/issues/86): Eric working on this
+
+# Aim to finish requirements by Friday

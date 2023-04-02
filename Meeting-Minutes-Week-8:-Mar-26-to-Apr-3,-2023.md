@@ -23,3 +23,4 @@
 - PR up for [#19](https://github.com/CMPUT301W23T40/CaptureTheQR/issues/19)
 - [#21](https://github.com/CMPUT301W23T40/CaptureTheQR/issues/21): close to done, need to test it
 - Nic: look into intent test for Map, Rachel - QR Library, Kevin - Main and Add QR, Anushka - Scoreboard
+- added ideas for extra features (every player can like a Code)

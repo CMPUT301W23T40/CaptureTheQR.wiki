@@ -17,3 +17,9 @@
 - Nic almost done [#19](https://github.com/CMPUT301W23T40/CaptureTheQR/issues/19)
 - Zhiwen to work on last query for [#21](https://github.com/CMPUT301W23T40/CaptureTheQR/issues/21), and Anushka for adding it to the spinner
 - plan to work 'extra' stuff on Sunday and Monday
+
+# April 2 Meeting
+- almost done 2 tickets remaining!!
+- PR up for [#19](https://github.com/CMPUT301W23T40/CaptureTheQR/issues/19)
+- [#21](https://github.com/CMPUT301W23T40/CaptureTheQR/issues/21): close to done, need to test it
+- Nic: look into intent test for Map, Rachel - QR Library, Kevin - Main and Add QR, Anushka - Scoreboard
